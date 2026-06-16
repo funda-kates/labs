@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd c:/Users/mziyabos/repos/mziyabo/funda-kates-labs && rm -rf labs/)",
+      "Bash(git commit -m ' *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\mziyabos\\repos\\mziyabo\\funda-kates-labs\\labs"
+    ]
+  }
+}
