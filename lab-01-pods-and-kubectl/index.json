@@ -1,0 +1,24 @@
+{
+  "title": "Lab 01 — Pods & kubectl",
+  "description": "Deploy your first Pod to a Kubernetes cluster and explore it using kubectl.",
+  "difficulty": "beginner",
+  "time": "25",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      { "title": "Explore the Cluster", "text": "step1.md" },
+      { "title": "Deploy a Pod", "text": "step2.md" },
+      { "title": "Inspect the Pod", "text": "step3.md" },
+      { "title": "Exec into the Pod", "text": "step4.md" },
+      { "title": "Extension — Naked Pod Behaviour", "text": "step5.md" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

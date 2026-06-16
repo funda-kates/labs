@@ -1,0 +1,25 @@
+{
+  "title": "Lab 06 — GitOps with ArgoCD",
+  "description": "Deploy an application from a GitHub repository using ArgoCD and observe automatic reconciliation.",
+  "difficulty": "intermediate",
+  "time": "30",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh"
+    },
+    "steps": [
+      { "title": "Access the ArgoCD UI", "text": "step1.md" },
+      { "title": "Create an ArgoCD Application", "text": "step2.md" },
+      { "title": "Sync from Git", "text": "step3.md" },
+      { "title": "Make a Change and Watch It Sync", "text": "step4.md" },
+      { "title": "Extension — Drift Detection & Self-Heal", "text": "step5.md" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

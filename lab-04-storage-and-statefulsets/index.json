@@ -1,0 +1,24 @@
+{
+  "title": "Lab 04 — Storage & StatefulSets",
+  "description": "Attach persistent storage to a Pod using a PVC and observe data surviving a Pod restart.",
+  "difficulty": "intermediate",
+  "time": "25",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      { "title": "Create a PersistentVolumeClaim", "text": "step1.md" },
+      { "title": "Deploy a Pod with Persistent Storage", "text": "step2.md" },
+      { "title": "Verify Data Persistence", "text": "step3.md" },
+      { "title": "Explore a StatefulSet", "text": "step4.md" },
+      { "title": "Extension — Scale the StatefulSet", "text": "step5.md" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

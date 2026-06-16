@@ -1,0 +1,24 @@
+{
+  "title": "Lab 03 — ConfigMaps & Secrets",
+  "description": "Decouple application configuration from container images using ConfigMaps and Secrets.",
+  "difficulty": "beginner",
+  "time": "25",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      { "title": "Create a ConfigMap", "text": "step1.md" },
+      { "title": "Consume ConfigMap as Environment Variables", "text": "step2.md" },
+      { "title": "Create a Secret", "text": "step3.md" },
+      { "title": "Consume Secret as a Volume Mount", "text": "step4.md" },
+      { "title": "Extension — Namespace Isolation", "text": "step5.md" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

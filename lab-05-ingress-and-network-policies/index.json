@@ -1,0 +1,24 @@
+{
+  "title": "Lab 05 — Ingress & Network Policies",
+  "description": "Route external traffic to two Services using an Ingress, then restrict Pod-to-Pod traffic with a NetworkPolicy.",
+  "difficulty": "intermediate",
+  "time": "30",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      { "title": "Deploy Two Services", "text": "step1.md" },
+      { "title": "Create an Ingress", "text": "step2.md" },
+      { "title": "Verify Path-Based Routing", "text": "step3.md" },
+      { "title": "Write a NetworkPolicy", "text": "step4.md" },
+      { "title": "Extension — Verify Policy Enforcement", "text": "step5.md" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

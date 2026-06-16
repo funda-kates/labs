@@ -1,0 +1,24 @@
+{
+  "title": "Lab 02 — Deployments & Services",
+  "description": "Create a replicated Deployment, observe self-healing, and expose it with a NodePort Service.",
+  "difficulty": "beginner",
+  "time": "25",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      { "title": "Create a Deployment", "text": "step1.md" },
+      { "title": "Test Self-Healing", "text": "step2.md" },
+      { "title": "Expose with a Service", "text": "step3.md" },
+      { "title": "Access the Application", "text": "step4.md" },
+      { "title": "Extension — Rolling Update & Rollback", "text": "step5.md" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

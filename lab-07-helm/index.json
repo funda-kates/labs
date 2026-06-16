@@ -1,0 +1,24 @@
+{
+  "title": "Lab 07 — Helm",
+  "description": "Install a public Helm chart, override values, upgrade a release, then create your own chart.",
+  "difficulty": "intermediate",
+  "time": "30",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      { "title": "Add a Helm Repository", "text": "step1.md" },
+      { "title": "Install a Chart", "text": "step2.md" },
+      { "title": "Override Values", "text": "step3.md" },
+      { "title": "Upgrade the Release", "text": "step4.md" },
+      { "title": "Extension — Create Your Own Chart", "text": "step5.md" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
