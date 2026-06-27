@@ -1,5 +1,5 @@
 {
-  "title": "Lab 07 — Helm",
+  "title": "Lab 06 — Helm",
   "description": "Install a public Helm chart, override values, upgrade a release, then create your own chart.",
   "difficulty": "intermediate",
   "time": "30",

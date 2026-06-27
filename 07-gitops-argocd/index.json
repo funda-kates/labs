@@ -1,5 +1,5 @@
 {
-  "title": "Lab 06 — GitOps with ArgoCD",
+  "title": "Lab 07 — GitOps with ArgoCD",
   "description": "Deploy an application from a GitHub repository using ArgoCD and observe automatic reconciliation.",
   "difficulty": "intermediate",
   "time": "30",
